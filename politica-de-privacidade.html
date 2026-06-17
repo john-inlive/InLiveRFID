@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <title>Política de Privacidade — InLive RFID</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #6b7280;
+      --accent: #1f6feb;
+      --border: #e5e7eb;
+      --soft: #f0f4f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin: 0 0 4px;
+      line-height: 1.25;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0 0 24px;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin: 32px 0 10px;
+      padding-top: 8px;
+    }
+    p { margin: 0 0 14px; }
+    a { color: var(--accent); }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .summary {
+      background: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 8px;
+    }
+    .summary h2 { margin-top: 0; }
+    .summary ul { margin-bottom: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 18px;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: var(--soft); font-weight: 600; }
+    blockquote {
+      margin: 0 0 14px;
+      padding: 12px 16px;
+      background: var(--soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      color: var(--text);
+    }
+    code {
+      background: var(--soft);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 28px 0; }
+    .footer {
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+      margin-top: 28px;
+    }
+    @media (max-width: 480px) {
+      .card { padding: 22px 18px; }
+      h1 { font-size: 1.45rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Política de Privacidade — InLive RFID</h1>
+      <p class="updated"><strong>Última atualização:</strong> 17 de junho de 2026</p>
+
+      <p>Esta política explica, de forma simples, quais dados o aplicativo <strong>InLive RFID</strong> (pacote <code>com.inlive.rfid</code>) utiliza e como eles são tratados.</p>
+
+      <div class="summary">
+        <h2>Resumo rápido</h2>
+        <ul>
+          <li>O app <strong>não coleta dados pessoais</strong> (nome, e-mail, localização, contatos).</li>
+          <li>O app <strong>não tem anúncios, nem rastreadores, nem analytics</strong>.</li>
+          <li>As leituras de etiquetas RFID vão <strong>apenas para o servidor (webhook) que você mesmo configura</strong> — a InLive não recebe esses dados.</li>
+          <li>O que o app guarda fica <strong>no próprio aparelho</strong>; as credenciais do webhook são <strong>armazenadas de forma criptografada</strong>.</li>
+        </ul>
+      </div>
+
+      <h2>1. Quem somos</h2>
+      <p>O InLive RFID é desenvolvido pela <strong>InLive</strong>. Para dúvidas sobre privacidade, fale com:
+      <a href="mailto:infra@inlive.com.br">infra@inlive.com.br</a>.</p>
+
+      <h2>2. O que o app faz</h2>
+      <p>O InLive RFID conecta-se por <strong>Bluetooth</strong> a um leitor de RFID (sled), faz a leitura de etiquetas (códigos EPC), permite localizar uma etiqueta específica ("radar") e pode <strong>enviar as leituras para um servidor (webhook) configurado por você</strong>.</p>
+
+      <h2>3. Quais dados o app trata</h2>
+      <table>
+        <thead>
+          <tr><th>Dado</th><th>Para que serve</th><th>Onde fica</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Códigos de etiquetas RFID (EPC) e contagens</strong></td>
+            <td>É o resultado do inventário/leitura</td>
+            <td>No aparelho; enviados <strong>apenas</strong> ao webhook que você configurar</td>
+          </tr>
+          <tr>
+            <td><strong>Configuração do webhook</strong> (endereço, porta e credenciais como senha/token/chave)</td>
+            <td>Permitir o envio das leituras ao seu servidor</td>
+            <td><strong>No aparelho, de forma criptografada</strong></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>O app <strong>não coleta</strong> nome, e-mail, telefone, contatos, nem a sua localização geográfica.</p>
+
+      <h2>4. Permissões que o app pede e por quê</h2>
+      <ul>
+        <li><strong>Bluetooth</strong> — conectar ao leitor de RFID.</li>
+        <li><strong>Câmera</strong> — ler códigos de barras para preencher a etiqueta-alvo do radar. As imagens são processadas <strong>no próprio aparelho</strong> (não são salvas nem enviadas a ninguém).</li>
+        <li><strong>Localização</strong> (somente no Android 11 ou inferior) — o sistema Android exige essa permissão para permitir o escaneamento Bluetooth. <strong>O app não usa a sua localização</strong> e não a rastreia (sinalizado com <code>neverForLocation</code>).</li>
+        <li><strong>Internet</strong> — enviar as leituras ao webhook que <strong>você</strong> configurar.</li>
+        <li><strong>Vibração</strong> — dar retorno de proximidade no radar.</li>
+      </ul>
+
+      <h2>5. Para onde vão os seus dados</h2>
+      <p>As leituras são enviadas <strong>somente</strong> ao endereço de webhook que você define dentro do app. <strong>A InLive não opera um servidor central que receba essas leituras</strong> — o destino e o uso desses dados são de responsabilidade de quem configura o app.</p>
+      <blockquote>Dica de segurança: prefira um endereço <strong>HTTPS</strong>. A segurança do envio depende do endereço que você configurar.</blockquote>
+
+      <h2>6. Compartilhamento com terceiros</h2>
+      <p><strong>Nenhum.</strong> O app não compartilha dados com terceiros, não usa serviços de publicidade, analytics ou rastreamento.</p>
+
+      <h2>7. Armazenamento e retenção</h2>
+      <ul>
+        <li>Os dados (leituras e configurações) ficam <strong>no seu aparelho</strong>.</li>
+        <li>As credenciais do webhook são guardadas de forma <strong>criptografada</strong>.</li>
+        <li>Os dados permanecem até você limpar os dados do app ou desinstalá-lo. O envio e a exportação das leituras acontecem <strong>por ação sua</strong>.</li>
+      </ul>
+
+      <h2>8. Segurança</h2>
+      <p>Adotamos medidas técnicas para proteger seus dados, como o armazenamento <strong>criptografado</strong> de credenciais no dispositivo. Nenhum método é 100% infalível, mas trabalhamos para manter suas informações protegidas.</p>
+
+      <h2>9. Seus direitos (LGPD)</h2>
+      <p>Como os dados ficam no seu aparelho e no servidor que você configura, <strong>você tem controle direto</strong> para acessá-los, corrigi-los ou apagá-los (limpando os dados do app ou desinstalando-o). Para outras dúvidas sobre privacidade, escreva para <a href="mailto:infra@inlive.com.br">infra@inlive.com.br</a>.</p>
+
+      <h2>10. Crianças</h2>
+      <p>O app é destinado a <strong>uso profissional</strong> e não é direcionado a menores de idade.</p>
+
+      <h2>11. Alterações nesta política</h2>
+      <p>Podemos atualizar esta política periodicamente. A data no topo indica a última revisão. Mudanças relevantes serão comunicadas dentro do app ou neste mesmo endereço.</p>
+
+      <h2>12. Contato</h2>
+      <p><strong>InLive</strong> — <a href="mailto:infra@inlive.com.br">infra@inlive.com.br</a></p>
+
+      <hr>
+      <p class="footer">© 2026 InLive · InLive RFID</p>
+    </div>
+  </div>
+</body>
+</html>
